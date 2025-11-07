@@ -1,0 +1,53 @@
+https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset
+
+
+
+This data set dates from 1988 and consists of four databases: Cleveland, Hungary, Switzerland, and Long Beach V. It contains 76 attributes, including the predicted attribute, but all published experiments refer to using a subset of 14 of them. The "target" field refers to the presence of heart disease in the patient. It is integer valued 0 = no disease and 1 = disease.
+
+
+1. Age: The age of the individual in years.
+
+2. Sex: The gender of the individual, typically represented as:
+   - 0: Female
+   - 1: Male
+
+3. Chest Pain Type: The type of chest pain experienced by the individual, categorized into four types:
+   - 0: Typical angina
+   - 1: Atypical angina
+   - 2: Non-anginal pain
+   - 3: Asymptomatic
+
+4. Resting Blood Pressure: The resting blood pressure of the individual measured in millimeters of mercury (mm Hg).
+
+5. Serum Cholesterol in mg/dl: The level of cholesterol in the blood, measured in milligrams per deciliter (mg/dl).
+
+6. Fasting Blood Sugar > 120 mg/dl: Indicates whether the fasting blood sugar level is greater than 120 mg/dl:
+   - 0: False (less than or equal to 120 mg/dl)
+   - 1: True (greater than 120 mg/dl)
+
+7. Resting Electrocardiographic Results: Results of the resting electrocardiogram (ECG), represented as:
+   - 0: Normal
+   - 1: Having ST-T wave abnormality (e.g., T wave inversions and/or ST elevation or depression of >0.05 mV)
+   - 2: Showing probable or definite left ventricular hypertrophy by Estes' criteria
+
+8. Maximum Heart Rate Achieved: The highest heart rate reached during exercise.
+
+9. Exercise Induced Angina: Indicates whether exercise-induced angina (chest pain) is present:
+   - 0: No
+   - 1: Yes
+
+10. Oldpeak: The ST depression induced by exercise relative to rest, measured in millimeters. It reflects the severity of ischemia (reduced blood flow to the heart).
+
+11. The Slope of the Peak Exercise ST Segment: The slope of the peak exercise ST segment, categorized into three types:
+    - 0: Upsloping
+    - 1: Flat
+    - 2: Downsloping
+
+12. Number of Major Vessels (0-3) Colored by Fluoroscopy: The number of major coronary arteries (0 to 3) visualized through fluoroscopy, which shows their condition and any blockages.
+
+13. Thal: Thallium stress test results, categorized as:
+    - 0: Normal
+    - 1: Fixed defect (no change in defect size in exercise)
+    - 2: Reversible defect (defect size changes with exercise)
+
+These parameters are often used in medical datasets, such as the one for predicting heart disease, to assess the health and risk factors of individuals. 
